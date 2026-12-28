@@ -10,7 +10,7 @@ export type Entry = {
 
 // Beyond the twenty-four deployed products there are another hundred-odd public
 // repositories. These are the ones worth pointing at. Everything is public at
-// github.com/bryankwandou.
+// github.com/VBryanKwandou.
 
 export const infrastructure: Entry[] = [
   {
@@ -19,7 +19,7 @@ export const infrastructure: Entry[] = [
     note: "A durable nonce holds an agent's Solana payment open while a person decides. Proved on devnet: the control window expired and the nonce still finalised four hours twenty-nine minutes later. Limits live in Rust rather than in a prompt.",
     lang: "TypeScript",
     year: "2026",
-    repo: "https://github.com/bryankwandou/aval-rail",
+    repo: "https://github.com/VBryanKwandou/aval-rail",
     live: "https://aval-site.vercel.app",
   },
   {
@@ -28,7 +28,7 @@ export const infrastructure: Entry[] = [
     note: "Solana substrate with no SDK underneath it, targeting wasm32-wasip2 agent plugins. Durable nonces, transaction encoding written by hand, injectable RPC. The canonical source the rest of the Aval work sits on.",
     lang: "Rust",
     year: "2026",
-    repo: "https://github.com/bryankwandou/aval-core",
+    repo: "https://github.com/VBryanKwandou/aval-core",
   },
   {
     name: "kernly",
@@ -36,7 +36,7 @@ export const infrastructure: Entry[] = [
     note: "Deterministic context compression for language agents, with a receipt for every run so the same input provably produces the same reduction.",
     lang: "TypeScript",
     year: "2026",
-    repo: "https://github.com/bryankwandou/kernly",
+    repo: "https://github.com/VBryanKwandou/kernly",
   },
   {
     name: "zeroclaw-plugins",
@@ -44,7 +44,7 @@ export const infrastructure: Entry[] = [
     note: "The official plugin registry behind ZeroClaw, wired into its search and install commands.",
     lang: "Rust",
     year: "2026",
-    repo: "https://github.com/bryankwandou/zeroclaw-plugins",
+    repo: "https://github.com/VBryanKwandou/zeroclaw-plugins",
   },
   {
     name: "loomstack",
@@ -52,7 +52,7 @@ export const infrastructure: Entry[] = [
     note: "Five million lines of specification corpus, plus the router that makes the pile queryable.",
     lang: "PLpgSQL",
     year: "2026",
-    repo: "https://github.com/bryankwandou/loomstack",
+    repo: "https://github.com/VBryanKwandou/loomstack",
   },
   {
     name: "QUANTCOIN",
@@ -60,7 +60,7 @@ export const infrastructure: Entry[] = [
     note: "A post-quantum layer one experiment built on ML-DSA-87 and ML-KEM-1024 with DAG consensus. Ambitious, and honest about being a research build.",
     lang: "Rust",
     year: "2025",
-    repo: "https://github.com/bryankwandou/QUANTCOIN",
+    repo: "https://github.com/VBryanKwandou/QUANTCOIN",
   },
 ];
 
@@ -71,7 +71,7 @@ export const applications: Entry[] = [
     note: "A business copilot for Indonesian small traders. Records and reads transactions from plain Indonesian and keeps SHA-256 verifiable books. Built for the IDCamp Developer Challenge.",
     lang: "TypeScript",
     year: "2026",
-    repo: "https://github.com/bryankwandou/solumkm",
+    repo: "https://github.com/VBryanKwandou/solumkm",
   },
   {
     name: "cadensa",
@@ -79,7 +79,7 @@ export const applications: Entry[] = [
     note: "Reproductive health tracking that keeps its signals on the device and its vault encrypted end to end. A cadence index rather than a calendar.",
     lang: "TypeScript",
     year: "2026",
-    repo: "https://github.com/bryankwandou/cadensa",
+    repo: "https://github.com/VBryanKwandou/cadensa",
   },
   {
     name: "anamneon",
@@ -87,7 +87,7 @@ export const applications: Entry[] = [
     note: "Patient history with the hash anchored on Solana devnet and the actual record encrypted off-chain, which is the only arrangement that makes sense for medical data.",
     lang: "TypeScript",
     year: "2026",
-    repo: "https://github.com/bryankwandou/anamneon",
+    repo: "https://github.com/VBryanKwandou/anamneon",
   },
   {
     name: "tanki-request",
@@ -95,7 +95,7 @@ export const applications: Entry[] = [
     note: "Water tanker request handling for PDAM Kota Makassar. Local government software for the city I live in.",
     lang: "TypeScript",
     year: "2026",
-    repo: "https://github.com/bryankwandou/tanki-request",
+    repo: "https://github.com/VBryanKwandou/tanki-request",
   },
   {
     name: "antigravity-ide-frontend",
@@ -103,7 +103,7 @@ export const applications: Entry[] = [
     note: "A full editor workbench rebuilt in the browser, with chat, terminal, and file tree. Mostly an exercise in how much of an IDE is layout.",
     lang: "JavaScript",
     year: "2026",
-    repo: "https://github.com/bryankwandou/antigravity-ide-frontend",
+    repo: "https://github.com/VBryanKwandou/antigravity-ide-frontend",
   },
   {
     name: "MOVV-BMI",
@@ -111,7 +111,7 @@ export const applications: Entry[] = [
     note: "A body composition tracker in Flutter, and the first mobile app I took far enough to be worth keeping.",
     lang: "Dart",
     year: "2025",
-    repo: "https://github.com/bryankwandou/MOVV-BMI",
+    repo: "https://github.com/VBryanKwandou/MOVV-BMI",
   },
   {
     name: "pocketledger",
@@ -119,7 +119,7 @@ export const applications: Entry[] = [
     note: "Offline expense tracking with a recurring transaction engine, aimed at the Play Store.",
     lang: "Dart",
     year: "2025",
-    repo: "https://github.com/bryankwandou/pocketledger-offline-expense-tracker",
+    repo: "https://github.com/VBryanKwandou/pocketledger-offline-expense-tracker",
   },
   {
     name: "atlas-quant",
@@ -127,7 +127,7 @@ export const applications: Entry[] = [
     note: "A trading research system. Where the interest in market structure turned into something executable.",
     lang: "TypeScript",
     year: "2025",
-    repo: "https://github.com/bryankwandou/atlas-quant",
+    repo: "https://github.com/VBryanKwandou/atlas-quant",
   },
   {
     name: "NusaHarvest",
@@ -135,7 +135,7 @@ export const applications: Entry[] = [
     note: "Agricultural supply work aimed at Indonesian growers rather than at an export market.",
     lang: "TypeScript",
     year: "2025",
-    repo: "https://github.com/bryankwandou/NusaHarvest",
+    repo: "https://github.com/VBryanKwandou/NusaHarvest",
   },
   {
     name: "EscrowKita",
@@ -143,7 +143,7 @@ export const applications: Entry[] = [
     note: "Escrow for Indonesian peer-to-peer trade, where the trust problem is genuinely unsolved.",
     lang: "TypeScript",
     year: "2025",
-    repo: "https://github.com/bryankwandou/EscrowKita",
+    repo: "https://github.com/VBryanKwandou/EscrowKita",
   },
   {
     name: "vericodeai",
@@ -151,7 +151,7 @@ export const applications: Entry[] = [
     note: "Code verification tooling. An early run at the checkability idea that later became most of the 2026 work.",
     lang: "TypeScript",
     year: "2025",
-    repo: "https://github.com/bryankwandou/vericodeai",
+    repo: "https://github.com/VBryanKwandou/vericodeai",
   },
   {
     name: "skyseed-isles",
@@ -159,7 +159,7 @@ export const applications: Entry[] = [
     note: "A browser game. Built to find out whether I could still make something with no compliance requirement in it.",
     lang: "JavaScript",
     year: "2026",
-    repo: "https://github.com/bryankwandou/skyseed-isles",
+    repo: "https://github.com/VBryanKwandou/skyseed-isles",
   },
 ];
 

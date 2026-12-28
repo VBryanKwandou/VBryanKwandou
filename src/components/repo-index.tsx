@@ -112,7 +112,7 @@ export function RepoIndex() {
                 )}
               </div>
               <a
-                href={`https://github.com/bryankwandou/${r.name}`}
+                href={`https://github.com/VBryanKwandou/${r.name}`}
                 target="_blank"
                 rel="noreferrer"
                 className="group inline-flex items-center gap-1.5 font-mono text-sm text-paper transition-colors duration-200 hover:text-ember"

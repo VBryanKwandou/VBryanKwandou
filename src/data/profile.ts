@@ -41,7 +41,7 @@ export const profile = {
   ],
 
   links: [
-    { label: "GitHub", href: "https://github.com/bryankwandou", handle: "bryankwandou" },
+    { label: "GitHub", href: "https://github.com/VBryanKwandou", handle: "VBryanKwandou" },
     { label: "LinkedIn", href: "https://linkedin.com/in/bryankwandou", handle: "bryankwandou" },
     { label: "Instagram", href: "https://instagram.com/bryan_kwandou", handle: "bryan_kwandou" },
     { label: "Threads", href: "https://threads.com/@bryan_kwandou", handle: "bryan_kwandou" },

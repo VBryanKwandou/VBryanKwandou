@@ -49,7 +49,7 @@ export const sources: Source[] = [
   {
     name: "GitHub",
     handle: "bryankwandou",
-    href: "https://github.com/bryankwandou",
+    href: "https://github.com/VBryanKwandou",
     method:
       "Pulled from the public REST API. Repository names, descriptions, languages, push dates, and homepage URLs are rendered exactly as the API returns them.",
     fields: [
@@ -71,7 +71,7 @@ export const sources: Source[] = [
   {
     name: "The deployed sites themselves",
     handle: "24 live URLs",
-    href: "https://github.com/bryankwandou?tab=repositories",
+    href: "https://github.com/VBryanKwandou?tab=repositories",
     method:
       "Screenshots are captures of the running product, taken through headless Chrome against the live URL. Nothing is a mockup, a figma export, or a render of a design that was never built.",
     fields: [

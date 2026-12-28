@@ -160,7 +160,7 @@ export default function Archive() {
 
           <Reveal>
             <a
-              href="https://github.com/bryankwandou?tab=repositories"
+              href="https://github.com/VBryanKwandou?tab=repositories"
               target="_blank"
               rel="noreferrer"
               className="group mt-12 inline-flex items-center gap-2 rounded-full border border-line-strong px-6 py-3 text-sm text-paper transition-colors duration-300 hover:border-ember hover:text-ember"
