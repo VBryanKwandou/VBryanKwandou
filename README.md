@@ -32,7 +32,7 @@ Every system below enforces deterministic authority boundaries in front of auton
 ### Verified Engineering Telemetry
 
 <div align="center">
-  <img src="https://vbryan-cron-hub.atlasquant-edge.workers.dev/profile/telemetry.svg" alt="Verified Engineering Telemetry" width="100%" />
+  <img src="https://vbryan-cron-hub.atlasquant-edge.workers.dev/profile/telemetry.svg?v=2" alt="Verified Engineering Telemetry" width="100%" />
 </div>
 
 ---
