@@ -17,6 +17,20 @@
 npx bryankwandou@latest
 ```
 
+<p align="center">
+  Mobile &amp; Web Developer · Building <b>QRIS × Crypto (Solana)</b>, Crowdfunding, and the <b>MOVV BMI</b> app | TypeScript · Flutter · Solana · AI<br/>
+  Makassar / Jayapura, Indonesia · he/him
+</p>
+
+<p align="center">
+  <a href="https://bryankwandou.vercel.app">Portfolio</a> ·
+  <a href="https://solq.my.id/">SOLQ</a> ·
+  <a href="https://orcid.org/0009-0009-1652-0995">ORCID</a> ·
+  <a href="https://linkedin.com/in/bryankwandou">LinkedIn</a> ·
+  <a href="https://tiktok.com/@nayrbryanGaming">TikTok</a> ·
+  <a href="https://x.com/nayrbryanGaming">X</a>
+</p>
+
 </div>
 
 ---
@@ -158,6 +172,21 @@ Every system below enforces deterministic authority boundaries in front of auton
 | **Stemloom** | Audio Workstation | In-browser Multitrack DSP &amp; Export Engine | [Live App](https://stemloom.vercel.app) | [Repo](https://github.com/VBryanKwandou/stemloom) |
 | **Cutwright** | Video Production | Browser Canvas &amp; WebCodecs Timeline Suite | [Live App](https://cutwright.vercel.app) | [Repo](https://github.com/VBryanKwandou/cutwright) |
 | **AvalRail** | Payment Routing | Durable Nonce Replay Defense &amp; Gas Abstraction | [Live App](https://aval-rail.vercel.app) | [Repo](https://github.com/VBryanKwandou/aval-rail) |
+
+---
+
+### Recovered Core &amp; Live Systems
+
+| Project | Description | Live System |
+| :--- | :--- | :---: |
+| **SOLQ** | QRIS × Solana payments | [solq.my.id](https://solq.my.id/) · [Vercel](https://solq.vercel.app) |
+| **Atlas Quant** | Autonomous trading system | [atlas-quant.vercel.app](https://atlas-quant.vercel.app) |
+| **NusaHarvest** | Agri startup platform | [nusaharvest.vercel.app](https://nusaharvest.vercel.app) |
+| **Voon** | Free unlimited meetings | [voon.vercel.app](https://voon.vercel.app) |
+| **Zynqio** | Quiz platform | [zynqio.vercel.app](https://zynqio.vercel.app) |
+| **VeriCode AI** | AI verification platform | [vericode-ai.vercel.app](https://vericode-ai.vercel.app) |
+| **EscrowKita** | Escrow platform | [escrowkita.vercel.app](https://escrowkita.vercel.app) |
+| **MOVV BMI** | Flutter health &amp; BMI mobile app | Google Play Store |
 
 ---
 
